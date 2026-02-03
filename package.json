@@ -1,0 +1,39 @@
+{
+  "name": "apgrd_medeia",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Vue web application for managing video recordings and TEI XML transcriptions",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "cd server && npm run dev",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview",
+    "type-check": "vue-tsc --noEmit",
+    "server:install": "cd server && npm install",
+    "server:start": "cd server && npm start"
+  },
+  "dependencies": {
+    "@primeuix/themes": "^2.0.3",
+    "@types/d3": "^7.4.3",
+    "d3": "^7.9.0",
+    "fast-xml-parser": "^5.3.4",
+    "pinia": "^3.0.4",
+    "primeicons": "^7.0.0",
+    "primevue": "^4.5.4",
+    "sass": "^1.97.3",
+    "vidstack": "^1.12.13",
+    "vue": "^3.5.24",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@primevue/auto-import-resolver": "^4.5.4",
+    "@types/node": "^25.2.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.8.1",
+    "typescript": "^5.9.3",
+    "unplugin-vue-components": "^31.0.0",
+    "vite": "^7.2.4",
+    "vue-tsc": "^3.2.4"
+  }
+}

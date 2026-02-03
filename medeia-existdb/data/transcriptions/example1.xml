@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="t1">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Medea - Royal National Theatre 2014 - Transcription</title>
+                <author>Euripides</author>
+                <respStmt xml:id="resp_actor_person_31430">
+                    <resp>actor</resp>
+                    <name ref="#resp_actor_person_31430">McCrory, Helen</name>
+                </respStmt>
+                <respStmt>
+                    <resp>Transcriber</resp>
+                    <name>Your Name</name>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>APGRD</publisher>
+                <date>2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <recordingStmt corresp="rec001">
+                    <media mimeType="video/mp4"
+                           url="medea-rnt-2014.mp4" dur="PT45M">
+                        <desc>Associated video file</desc>
+                    </media>
+                    <recording type="video" dur-iso="PT2H15M30S">
+                        <date>2014-10-15</date>
+                        <broadcast>
+                            <ab>Royal National Theatre</ab>
+                        </broadcast>
+                    </recording>
+                </recordingStmt>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <front>
+            <castList>
+                <castItem>
+                    <role xml:id="role_medea">Medea</role>
+                    <actor ref="#person_31430">Helen McCrory</actor>
+                </castItem>
+                <castItem>
+                    <role xml:id="role_unknown">Unknown</role>
+                </castItem>
+            </castList>
+        </front>
+        <body>
+          <div type="transcript">
+            <timeline xml:id="TL01" unit="s">
+              <!-- Start of transcription -->
+              <when xml:id="T0"/>
+              <when xml:id="T1" interval="1.361" since="#T0"/>
+              <when xml:id="T12" interval="3.234" since="#T0"/>
+              <when xml:id="T13" interval="9.882" since="#T0"/>
+              <when xml:id="T14" interval="10.523" since="#T0"/>
+            </timeline>
+            <stage setting="indoor" type="blackBoxOrStudio" venueRef="3992" start="#T1603" end="#T1602"/>
+                  
+            <!-- Utterances organized by structural elements -->
+            <div type="act" n="1" xml:id="act_60625" synch="#T1 #T2">
+              <head>Part I: Ismene</head>
+              <bodyCount n="1" personType="actor" start="#T1604" end="#T1605"/>
+              <div type="dialogue">
+                <u who="#role_medea" resp="#resp_actor_person_3075" start="#T12" end="#T13"> Oh, how I wish that the Argo had never sailed...</u>
+              </div>
+            </div>
+          </div>
+        </body>
+    </text>
+</TEI>

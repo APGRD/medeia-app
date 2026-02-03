@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<meta xmlns="http://exist-db.org/xquery/repo">
+    <description>Video recordings and TEI transcriptions for APGRD</description>
+    <author>Your Name</author>
+    <website>https://www.apgrd.ox.ac.uk/</website>
+    <status>stable</status>
+    <license>MIT</license>
+    <copyright>true</copyright>
+    <type>application</type>
+    <target>medeia</target>
+    <prepare>pre-install.xql</prepare>
+    <finish>post-install.xql</finish>
+    <permissions user="medeia" password="medeia" group="medeia" 
+                mode="rw-rw-r--"/>
+</meta>

@@ -1,0 +1,16 @@
+@use 'variables' as v;
+
+:export {
+  eventActColor: v.$event-color-act;
+  eventSceneColor: v.$event-color-scene;
+  eventUtteranceColor: v.$event-color-utterance;
+  eventBodyCountColor: v.$event-color-body-count;
+  eventStageColor: v.$event-color-stage;
+  eventSetColor: v.$event-color-set;
+  eventActionColor: v.$event-color-action;
+  eventEntranceColor: v.$event-color-entrance;
+  eventExitColor: v.$event-color-exit;
+  eventSelectedColor: v.$event-color-selected;
+  eventSelectedStrokeWidth: v.$event-selected-stroke-width;
+  eventBackgroundColor: v.$event-color-background;
+}

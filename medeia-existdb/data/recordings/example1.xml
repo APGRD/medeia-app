@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recording xml:id="r1">
+    <title>Medea Performance - Royal National Theatre 2014</title>
+    <date>2014-10-15</date>
+    <duration>02:15:30</duration>
+    <description>
+        A performance of Euripides' Medea at the Royal National Theatre.
+    </description>
+    <videoUrl>/videos/medea-rnt-2014.mp4</videoUrl>
+    <transcriptionId>t1</transcriptionId>
+    <metadata>
+        <venue>Royal National Theatre</venue>
+        <director>Carrie Cracknell</director>
+        <performers>
+            <performer role="Medea">Helen McCrory</performer>
+            <performer role="Jason">Danny Sapani</performer>
+        </performers>
+        <language>en</language>
+        <production-company>National Theatre</production-company>
+    </metadata>
+</recording>
